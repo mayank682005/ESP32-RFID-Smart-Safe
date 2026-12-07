@@ -157,14 +157,4 @@ Select your ESP32 board and port, then upload. Open the Serial Monitor to see th
 - Add a door-open alarm using the Hall sensor, and push notifications (Telegram/email) on denied access.
 - Add HTTPS and authentication to the dashboard.
 
-## Project Structure
 
-```
-.
-├── safe.ino      # Main sketch (firmware + embedded web page)
-└── README.md
-```
-
-## License
-
-Released under the [MIT License](LICENSE). *(Add a `LICENSE` file to your repo.)*
